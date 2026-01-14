@@ -1,0 +1,12 @@
+# Dotfiles
+
+Hyprland + CachyOS setup.
+
+Includes:
+- Hyprland
+- Kitty
+- Fastfetch
+- Gamescope workflow
+- NVIDIA tuning
+
+2560x1600 display, Wayland-native.
