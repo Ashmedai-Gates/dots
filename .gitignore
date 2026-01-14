@@ -1,0 +1,15 @@
+# secrets / tokens
+*.key
+*.pem
+*.gpg
+*.age
+.env
+.env.*
+
+# misc
+.DS_Store
+*.swp
+*.swo
+
+# local-only
+.cache/
